@@ -1,0 +1,4 @@
+pydantic
+langgraph
+streamlit
+psycopg
